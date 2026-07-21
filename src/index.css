@@ -1,0 +1,45 @@
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+nav{
+    background:#333;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:20px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+div{
+    padding:20px;
+}
+
+button{
+    margin-top:15px;
+    padding:8px 15px;
+}
+
+input{
+    padding:8px;
+    width:300px;
+}
+
+.light{
+    background:white;
+    color:black;
+    min-height:100vh;
+}
+
+.dark{
+    background:#121212;
+    color:white;
+    min-height:100vh;
+}
